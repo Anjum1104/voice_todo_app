@@ -1,4 +1,5 @@
 # Aesthetic AI To-Do
+Check out the live version here: [Aesthetic Voice To-Do](https://aesthetic-voice-todo-xzlm.onrender.com)
 
 A modern, voice-activated to-do list application designed with a premium aesthetic and smooth interactions.
 
@@ -12,4 +13,3 @@ A modern, voice-activated to-do list application designed with a premium aesthet
 
 ## Deployment
 
-Check out the live version here: [Aesthetic Voice To-Do](https://aesthetic-voice-todo-xzlm.onrender.com)
